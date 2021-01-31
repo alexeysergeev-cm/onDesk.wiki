@@ -20,7 +20,7 @@ onDesk is (a Trello clone) a tool that organizes your projects and ideas into de
 
 5.Sharing desks (02/16/2021, 1 day)
 * Users can share desks
-# Users can invite other users to a team
+* Users can invite other users to a team
 
 
 6.Comments & Due dates (02/18/2021, 2 day)
