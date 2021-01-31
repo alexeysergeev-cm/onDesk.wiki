@@ -1,3 +1,4 @@
-Welcome to the onDesk wiki!
+# Welcome to the onDesk wiki!
 
-[MVP List](https://github.com/alexeysergeev-cm/onDesk/wiki/MVP-List)
+[onDesk live](https://github.com/alexeysergeev-cm/onDesk/wiki)
+* [MVP List](https://github.com/alexeysergeev-cm/onDesk/wiki/MVP-List)
