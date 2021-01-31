@@ -16,14 +16,16 @@ onDesk is (a Trello clone) a tool that organizes your projects and ideas into de
 
 4.Lists & Papers (02/15/2021, 2 days)
 * Logged in users can create, delete, update Lists & Papers 
-* Implement ‘Drag and Drop’ Feature
+* Implement ‘Drag and Drop’ feature
 
 5.Sharing desks (02/16/2021, 1 day)
 * Users can share desks
+# Users can invite other users to a team
 
 
 6.Comments & Due dates (02/18/2021, 2 day)
-* Users can search for other users through text to see that user's profile
+* Users can comment on other users desks (as long as on the same team, if in team).
+* Users able to add due dates
 
 7.Production README (02/19/2021, 0.5 days)
 
