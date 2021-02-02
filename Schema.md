@@ -69,4 +69,4 @@
 * `author_id` references `users`
 * index on `author_id`
 
-// Notice that `desks` & `list` have identical tables.
+// Notice that `desks` & `lists` are identical tables.
