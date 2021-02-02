@@ -27,4 +27,46 @@
 | updated_at  | datetime  | not null                       |
 
 * `author_id` references `users`
+* index on `author_id` & `title`
+
+## `Lists` 
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `author_id` references `users`
+* index on `author_id` & `title`
+
+## `Papers`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| description | string    | not null
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `author_id` references `users`
+* index on `author_id` & `title`
+
+## `Comments`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | string    | not null
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `author_id` references `users`
 * index on `author_id`
+
+// Notice that `desks` & `list` have identical tables.
