@@ -46,7 +46,7 @@
          id: 22,
          title: 'Clothes to pack',
          description: 'Get ready for Tropical Environment, get the right clothes: short, 
-                       flip-flops.. ec',
+                       flip-flops etc.',
          author_id: 4
       },
       47: {
@@ -55,6 +55,7 @@
          description: 'Hire Scientists and Engineers. Create an excel table.',
          author_id: 4
       },
-  },
+  }
+}
  
 ```
