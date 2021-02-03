@@ -46,7 +46,7 @@
       22: {
          id: 22,
          title: 'Clothes to pack',
-         description: 'Get ready for Tropical Environment, get the right clothes: short, flipflops etc ',
+         description: 'Get ready for tropical environment, get the right clothes: shorts, flipflops etc ',
          author_id: 4
       },
       47: {
