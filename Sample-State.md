@@ -40,7 +40,8 @@
          id: 2,
          title: 'Recruitment',
          author_id: 13
-      },
+      }
+    },
     papers: {
       22: {
          id: 22,
@@ -54,8 +55,8 @@
          description: 'Hire Scientists and Engineers. Create an excel table.',
          author_id: 13
       },
-   },
-   comments: {
+    },
+    comments: {
       1: {
          id: 1,
          body: 'I am excited!',
@@ -66,7 +67,9 @@
          title: 'I have one Scientist in mind to ask join the team!',
          author_id: 67
       }
-   }
+    }
+  }
 }
+
  
 ```
