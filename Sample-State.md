@@ -1,43 +1,57 @@
 ```js
 {
   entities: {
-    chirps: {
+    desks: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        title: "family trip to Hawaii",
+        authorId: 4,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        title: "Space Exploration",
+        authorId: 13,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        title: "Electric Vehicles Production",
+        authorId: 13,
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      4: {
+        id: 4,
+        username: "xEngineer",
+        email: "boomba@gmail.com"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      13: {
+        id: 13,
+        username: "Tsunami322",
+        email: "neverLetGo@gmail.com"
       }
     },
+    lists: {
+      1: {
+         id: 1,
+         title: 'Items to pack',
+         author_id: 4
+      },
+      2: {
+         id: 1,
+         title: 'Recruitment',
+         author_id: 4
+      },
+    papers: {
+      22: {
+         id: 22,
+         title: '',
+         author_id: 4
+      },
+      47: {
+         id: 47,
+         title: 'Recruitment',
+         author_id: 4
+      },
   },
-  ui: {
-    loading: true/false,
-    modal: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
-}
+ 
 ```
