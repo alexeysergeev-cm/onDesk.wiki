@@ -33,7 +33,7 @@
     lists: {
       1: {
          id: 1,
-         title: 'Items to pack',
+         title: 'Items List',
          author_id: 4
       },
       2: {
@@ -44,12 +44,15 @@
     papers: {
       22: {
          id: 22,
-         title: '',
+         title: 'Clothes to pack',
+         description: 'Get ready for Tropical Environment, get the right clothes: short, 
+                       flip-flops.. ec',
          author_id: 4
       },
       47: {
          id: 47,
          title: 'Recruitment',
+         description: 'Hire Scientists and Engineers. Create an excel table.',
          author_id: 4
       },
   },
