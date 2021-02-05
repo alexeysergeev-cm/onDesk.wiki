@@ -1,1 +1,20 @@
-//info
++ `/`
+  + `Home` ? (or intro page)
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/:userId/desks`
+  + `DeskIndex`
+    + `DeskIndexItem`
++ `/:deskId/deskName`
+  + `DeskComponent`
+  + `ListIndex`
+    + `PaperIndex`
+      + `PaperIndexItem`
++ `/:paperId/paperName`
+  + `PaperComponent`
++ `/desks/new`
+  + `DeskForm`
++ `/desks/:deskId/edit`
+  + `DeskForm`
