@@ -1,5 +1,5 @@
 + `/`
-  + `Home` ? (or intro page)
+  + `Home` 
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -13,7 +13,7 @@
     + `PaperIndex`
       + `PaperIndexItem`
 + `/:paperId/paperName`
-  + `PaperComponent`
+  + `PaperComponent` (`PaperModal`)
 + `/desks/new`
   + `DeskForm`
 + `/desks/:deskId/edit`
