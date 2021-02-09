@@ -67,6 +67,13 @@
          title: 'I have one Scientist in mind to ask join the team!',
          authorId: 67
       }
+    },
+    DeskMembership: {
+      1: {
+         id: 1,
+         deskId: 3,
+         authorId: 14
+      }
     }
   },
   ui:{
