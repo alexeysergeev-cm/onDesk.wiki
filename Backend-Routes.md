@@ -25,7 +25,9 @@
 * `DELETE /api/list/:id` - delete a list
 
 ### `deskMembership`
-* `POST /api/deskMembership` - join a desk
-* `DELETE /api/deskMembership/:userId` - leave desk
+* `POST /api/deskMembership/:deskId` - join a desk
+* `DELETE /api/deskMembership/:deskId` - leave a desk
+* `POST /api/deskMembership/:userId` - invite a user
+* `DELETE /api/deskMembership/:userId` - remove a user
 
 
