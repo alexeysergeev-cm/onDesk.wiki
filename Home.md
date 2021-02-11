@@ -3,7 +3,7 @@ Welcome to the onDesk wiki!
 # onDesk Design Documents
 ---
 
-[onDesk live](https://github.com/alexeysergeev-cm/onDesk/wiki)
+[onDesk live](https://ondesk.herokuapp.com/#/)
 * [MVP List](https://github.com/alexeysergeev-cm/onDesk/wiki/MVP-List)
 * [Schema](https://github.com/alexeysergeev-cm/onDesk/wiki/Schema)
 * [Sample State](https://github.com/alexeysergeev-cm/onDesk/wiki/Sample-State)
